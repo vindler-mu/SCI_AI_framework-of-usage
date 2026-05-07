@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aplikace a deklarace · Rámec AI v akademické práci</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>Rámec pro transparentní použití AI v akademické práci</h1>
+    <p class="lead">Systematický přístup k deklarování použití umělé inteligence v závěrečných pracích a výzkumných výstupech. První pracovní verze určená pro AI metodiky Masarykovy univerzity.</p>
+  </div>
+</header>
+
+<nav>
+  <div class="inner">
+    <a href="index.html">Motivace a platnost</a>
+    <a href="matice.html">Matice rizik</a>
+    <a href="deklarace.html" class="active">Aplikace a deklarace</a>
+  </div>
+  <div class="subnav">
+    <div class="inner">
+      <a href="#kam">Kde v textu popsat</a>
+      <a href="#deklarace">Šablony deklarací</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<section id="kam">
+  <h2>Kde v textu práce AI popsat</h2>
+  <p>Samotná deklarace na začátku práce nestačí. Popisuje, <em>co</em> bylo použito, ale podle role AI patří popis i na další místa v textu. Tři otázky, na které musí odpovědět každá práce:</p>
+
+  <div class="concept-grid">
+    <div class="concept">
+      <h4>Nástroj → Metodologie</h4>
+      <p><strong>JAK jsem to udělal?</strong></p>
+      <p>Popis technického postupu: nástroj, verze, parametry, úkon. Stejná logika jako u jakéhokoli jiného softwaru nebo přístroje.</p>
+      <p><em>Příklad: „Pro přepis rozhovorů byl použit Whisper (OpenAI). Přepisy byly ověřeny poslechem."</em></p>
+    </div>
+    <div class="concept">
+      <h4>Konzultant → Zdůvodnění rozhodnutí</h4>
+      <p><strong>PROČ jsem se rozhodl takto?</strong></p>
+      <p>AI ovlivnila autorovo rozhodování. Nejde o to, že AI něco udělala, ale že ovlivnila, jaké možnosti autor zvažoval a proč zvolil právě tuto cestu.</p>
+      <p><em>Příklad: „Na základě přehledu dostupných přístupů, včetně konzultace s AI, byla zvolena metoda X, protože..."</em></p>
+    </div>
+    <div class="concept">
+      <h4>Interpret → Omezení práce</h4>
+      <p><strong>CO TO ZNAMENÁ pro platnost výsledků?</strong></p>
+      <p>Důsledky delegace analytické nebo interpretační práce: možná zkreslení, omezení zobecnitelnosti, riziko konfabulací.</p>
+      <p><em>Příklad: „AI syntéza literatury mohla vnést selekční zkreslení směrem k anglickojazyčným zdrojům."</em></p>
+    </div>
+  </div>
+
+  <h3>Mapování na barvy matice</h3>
+  <p>Ne každé použití AI vyžaduje všechny tři vrstvy. Hloubku popisu určuje barva buňky:</p>
+  <div class="risk-grid">
+    <div class="concept bg-green">
+      <h4>Zelené buňky</h4>
+      <p>Stačí <strong>deklarace</strong>, případně zmínka v metodologii.</p>
+    </div>
+    <div class="concept bg-yellow">
+      <h4>Žluté buňky</h4>
+      <p><strong>Deklarace</strong> plus zmínka ve <strong>zdůvodnění rozhodnutí</strong>.</p>
+    </div>
+    <div class="concept bg-orange">
+      <h4>Oranžové buňky</h4>
+      <p><strong>Deklarace</strong> plus <strong>zdůvodnění rozhodnutí</strong>, případně reflexe v omezeních.</p>
+    </div>
+    <div class="concept bg-red">
+      <h4>Červené buňky</h4>
+      <p><strong>Deklarace</strong> plus <strong>metodologie</strong> plus reflexe v <strong>omezeních práce</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="deklarace">
+  <h2>Šablony deklarací</h2>
+  <p>Deklarace není přiznání provinění. Je to transparentní popis toho, jak autor s AI pracoval a kde zůstala jeho vlastní kognitivní práce. Měla by čtenáři umožnit odpovědět na tři otázky: <strong>Co AI udělala?</strong> <strong>Co udělal autor?</strong> <strong>Co se s AI výstupem stalo?</strong></p>
+
+  <div class="test-box">
+    <strong>Pravidlo iterativnosti:</strong> Reálné použití AI je konverzační. Autor může začít konzultací a sklouznout k převzetí. Deklarace zachycuje výsledný stav, ne počáteční záměr. Pravidlo: deklarovat nejvyšší dosažené riziko.
+  </div>
+
+  <h3>Tři typy AI nástrojů</h3>
+  <p>Volba šablony deklarace závisí na typu AI nástroje:</p>
+  <div class="concept-grid">
+    <div class="concept">
+      <h4>Generativní AI</h4>
+      <p>ChatGPT, Claude, Gemini, Copilot. Otevřené systémy, kde uživatel řídí zadání. Celé spektrum rolí je možné. <strong>Deklarace: varianta B.</strong></p>
+    </div>
+    <div class="concept">
+      <h4>Specializované výzkumné AI</h4>
+      <p>Elicit, Consensus, Scite, Research Rabbit, AI funkce v ATLAS.ti a NVivo. Často interpret maskovaný jako nástroj. <strong>Deklarace: varianta B.</strong></p>
+    </div>
+    <div class="concept">
+      <h4>Vědecké výpočetní AI</h4>
+      <p>AlphaFold, RoseTTAFold, DeepVariant, AI segmentace v mikroskopii. AI je vědecký přístroj. Patří do metodické části. <strong>Deklarace: varianta C.</strong></p>
+    </div>
+  </div>
+
+  <div class="template">
+    <div class="template-header">
+      <h3>Varianta A: Bez použití AI</h3>
+      <button class="copy-btn" data-target="tpl-a">Kopírovat</button>
+    </div>
+    <div class="template-body" id="tpl-a">Prohlašuji, že jsem při vypracování této práce nepoužil/a nástroje umělé inteligence (AI) a že jsem plně zodpovědný/á za obsah této práce.</div>
+  </div>
+
+  <div class="template">
+    <div class="template-header">
+      <h3>Varianta B: S použitím generativní nebo specializované AI</h3>
+      <button class="copy-btn" data-target="tpl-b">Kopírovat</button>
+    </div>
+    <div class="template-body" id="tpl-b">Prohlašuji, že jsem při vypracování této práce použil/a nástroje umělé inteligence (AI), a to v souladu s principy akademické integrity definovanými Masarykovou univerzitou, a to následujícím způsobem:
+
+Ve fázi [fáze práce] byl použit [název nástroje] ([AI model, verze]) pro [konkrétní účel]. S výstupy bylo naloženo tak, že [podnět k vlastnímu zpracování / převzetí s úpravou / převzetí]. [Popis vlastního přínosu, co konkrétně zůstalo na autorovi.]
+
+<em>Tento odstavec opakujte pro každou fázi, ve které byl AI nástroj použit.</em>
+
+Za správnost a původnost celé práce včetně částí, kde byly nástroje AI použity, přebírám plnou odpovědnost.</div>
+  </div>
+
+  <div class="template">
+    <div class="template-header">
+      <h3>Varianta B: Příklad vyplnění</h3>
+      <button class="copy-btn" data-target="tpl-b-example">Kopírovat</button>
+    </div>
+    <div class="template-body" id="tpl-b-example">Ve fázi rešerše literatury byl použit Elicit (GPT-4) pro vyhledávání relevantních zdrojů k tématu AI gramotnosti. S výstupy bylo naloženo jako s podnětem k vlastnímu zpracování; všechny identifikované zdroje jsem dohledal/a v databázích a přečetl/a v plném znění.
+
+Ve fázi psaní a komunikace byl použit Claude (Sonnet 4) pro jazykovou korekturu finálního textu a překlad abstraktu do angličtiny. Výstupy byly převzaty po kontrole terminologické správnosti.</div>
+  </div>
+
+  <div class="template">
+    <div class="template-header">
+      <h3>Varianta C: S použitím vědeckých výpočetních AI</h3>
+      <button class="copy-btn" data-target="tpl-c">Kopírovat</button>
+    </div>
+    <div class="template-body" id="tpl-c">Prohlašuji, že jsem při vypracování této práce použil/a výpočetní nástroje využívající metody umělé inteligence, a to v souladu s principy akademické integrity definovanými Masarykovou univerzitou. Tyto nástroje ([např. AlphaFold 3, DeepVariant 1.6]) byly použity jako součást výzkumné metodologie a jsou podrobně popsány v metodické části práce (kapitola [X]), včetně verzí, parametrů a způsobu validace výstupů.
+
+Za správnost a původnost celé práce přebírám plnou odpovědnost.</div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Rámec pro transparentní použití AI v akademické práci &middot; Pracovní verze, Masarykova univerzita &middot; Květen 2026</p>
+  <p>Vojtěch Velísek &middot; ÚK PřF MU</p>
+</footer>
+
+
+<script>
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const target = document.getElementById(btn.dataset.target);
+    const text = target.innerText;
+    navigator.clipboard.writeText(text).then(() => {
+      const original = btn.textContent;
+      btn.textContent = 'Zkopírováno';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1800);
+    });
+  });
+});
+</script>
+
+</body>
+</html>

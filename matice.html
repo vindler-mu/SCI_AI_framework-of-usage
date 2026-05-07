@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matice rizik · Rámec AI v akademické práci</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>Rámec pro transparentní použití AI v akademické práci</h1>
+    <p class="lead">Systematický přístup k deklarování použití umělé inteligence v závěrečných pracích a výzkumných výstupech. První pracovní verze určená pro AI metodiky Masarykovy univerzity.</p>
+  </div>
+</header>
+
+<nav>
+  <div class="inner">
+    <a href="index.html">Motivace a platnost</a>
+    <a href="matice.html" class="active">Matice rizik</a>
+    <a href="deklarace.html">Aplikace a deklarace</a>
+  </div>
+  <div class="subnav">
+    <div class="inner">
+      <a href="#osy">Osy matice</a>
+      <a href="#faze">Sedm fází</a>
+      <a href="#rizika">Úrovně rizika</a>
+      <a href="#matice">Přehledová matice</a>
+      <a href="#podrobne">Podrobné rozepsání</a>
+      <a href="#vzorce">Klíčové vzorce</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<section id="osy">
+  <h2>Dvě osy matice</h2>
+
+  <h3>Osa 1: Role AI (jak AI pracuje)</h3>
+  <div class="concept-grid">
+    <div class="concept">
+      <h4>Nástroj</h4>
+      <p>AI vykonává přesně zadaný úkon. Výstup je předvídatelný a ověřitelný. Člověk by to zvládl sám, AI to zrychluje.</p>
+      <p><em>Překlad, formátování, přepis, OCR, generování synonym.</em></p>
+    </div>
+    <div class="concept">
+      <h4>Konzultant</h4>
+      <p>AI navrhuje varianty, směry, zpětnou vazbu. Kritéria a rozhodnutí zůstávají na člověku. Evaluační kompetence je u výzkumníka.</p>
+      <p><em>Brainstorming témat, návrhy metod, zpětná vazba na text, návrhy kódů pro revizi.</em></p>
+    </div>
+    <div class="concept">
+      <h4>Interpret</h4>
+      <p>AI analyzuje, syntetizuje, vyvozuje závěry. Kognitivní práce je delegována. Člověk by musel být odborníkem, aby výstup posoudil.</p>
+      <p><em>Syntéza literatury, tematická analýza dat, formulace závěrů, komparativní analýza.</em></p>
+    </div>
+  </div>
+  <div class="test-box">
+    <strong>Klíčový test:</strong> Umíš výstup AI jednoznačně ověřit? Ano = nástroj. Potřeboval bys být odborníkem, abys ho posoudil? Interpret. Mezi tím = konzultant.
+  </div>
+
+  <h3>Osa 2: Nakládání s výstupem (co člověk udělá)</h3>
+  <div class="concept-grid">
+    <div class="concept">
+      <h4>Podnět</h4>
+      <p>AI výstup slouží jako inspirace. Ve finální práci se přímo neobjeví; prošel kompletní transformací přes vlastní myšlení autora.</p>
+    </div>
+    <div class="concept">
+      <h4>Úprava</h4>
+      <p>Autor převezme výstup AI a modifikuje ho. Kvalita úprav rozhoduje o všem: od kosmetiky (problematické) po zásadní restrukturaci (přijatelné).</p>
+    </div>
+    <div class="concept">
+      <h4>Převzetí</h4>
+      <p>Autor použije výstup AI bez úprav nebo s minimálními změnami. Legitimní u nástrojových úkonů, problematické u interpretačních.</p>
+    </div>
+  </div>
+  <div class="test-box">
+    <strong>Klíčový test:</strong> Objeví se AI výstup ve finální práci? Ne = podnět. Ano, ale změněný = úprava. Ano, v původní podobě = převzetí.
+  </div>
+</section>
+
+<section id="faze">
+  <h2>Sedm fází výzkumného workflow</h2>
+  <ol>
+    <li><strong>Vymezení výzkumného problému</strong>: téma, výzkumná otázka, cíl</li>
+    <li><strong>Rešerše literatury</strong>: zmapování existujícího poznání</li>
+    <li><strong>Design výzkumu</strong>: volba metody, výzkumný plán</li>
+    <li><strong>Sběr dat / pramenů</strong>: empirický materiál, prameny, texty</li>
+    <li><strong>Analýza</strong>: zpracování materiálu</li>
+    <li><strong>Interpretace výsledků</strong>: závěry, odpověď na výzkumnou otázku</li>
+    <li><strong>Komunikace</strong>: psaní textu, příprava prezentace, formulace pro cílové publikum</li>
+  </ol>
+  <p>Fáze 6 (interpretace) a 7 (komunikace) jsou odděleny záměrně. Interpretace je epistemický akt (tvorba poznání), komunikace je rétoricko-textový akt (přenos poznání). AI při psaní textu nutně také interpretuje (volí důrazy, rámuje argumenty), což vytváří skryté riziko prolínání.</p>
+</section>
+
+<section id="rizika">
+  <h2>Čtyři úrovně rizika</h2>
+  <div class="risk-grid">
+    <div class="concept bg-green">
+      <h4>V pořádku (zelená)</h4>
+      <p>Člověk si zachovává plnou kontrolu nad rozhodováním. Výstup je ověřitelný. AI zrychluje, ale neovlivňuje poznávací proces.</p>
+    </div>
+    <div class="concept bg-yellow">
+      <h4>Nízké riziko (žlutá)</h4>
+      <p>AI mírně ovlivňuje prostor možností, které člověk zvažuje. Riziko je zvládnutelné, pokud si člověk uvědomuje omezení.</p>
+    </div>
+    <div class="concept bg-orange">
+      <h4>Střední riziko (oranžová)</h4>
+      <p>AI spoluurčuje výsledek. Člověk sice rozhoduje, ale na základě rámce, který nastavila AI. Vyžaduje reflektovaný přístup a konkrétní deklaraci.</p>
+    </div>
+    <div class="concept bg-red">
+      <h4>Vysoké riziko (červená)</h4>
+      <p>AI de facto provádí kognitivní práci za člověka. Výstup vypadá jako výzkum, ale chybí vlastní analytická cesta. Problém akademické integrity.</p>
+    </div>
+    <div class="concept bg-gray risk-full">
+      <h4>Nepravděpodobné (šedá)</h4>
+      <p>Kombinace, která v praxi nedává smysl (např. instrumentální výstup jako podnět k vlastnímu myšlení).</p>
+    </div>
+  </div>
+</section>
+
+<section id="matice">
+  <h2>Přehledová matice</h2>
+  <div class="legend">
+    <span class="legend-item bg-green">V pořádku</span>
+    <span class="legend-item bg-yellow">Nízké riziko</span>
+    <span class="legend-item bg-orange">Střední riziko</span>
+    <span class="legend-item bg-red">Vysoké riziko</span>
+    <span class="legend-item bg-gray">Nepravděpodobné</span>
+  </div>
+  <div class="matrix-wrap">
+    <table class="matrix">
+      <thead>
+        <tr>
+          <th rowspan="2">Fáze</th>
+          <th colspan="3" class="role">Nástroj</th>
+          <th colspan="3" class="role">Konzultant</th>
+          <th colspan="3" class="role">Interpret</th>
+        </tr>
+        <tr>
+          <th>Podnět</th><th>Úprava</th><th>Převzetí</th>
+          <th>Podnět</th><th>Úprava</th><th>Převzetí</th>
+          <th>Podnět</th><th>Úprava</th><th>Převzetí</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>1. Vymezení problému</th>
+          <td class="bg-gray">—</td><td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td>
+          <td class="bg-green">V pořádku</td><td class="bg-yellow">Nízké</td><td class="bg-orange">Střední</td>
+          <td class="bg-yellow">Nízké</td><td class="bg-orange">Střední</td><td class="bg-red">Vysoké</td>
+        </tr>
+        <tr>
+          <th>2. Rešerše literatury</th>
+          <td class="bg-gray">—</td><td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td>
+          <td class="bg-green">V pořádku</td><td class="bg-yellow">Nízké</td><td class="bg-red">Vysoké</td>
+          <td class="bg-yellow">Nízké</td><td class="bg-red">Vysoké</td><td class="bg-red">Vysoké</td>
+        </tr>
+        <tr>
+          <th>3. Design výzkumu</th>
+          <td class="bg-gray">—</td><td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td>
+          <td class="bg-green">V pořádku</td><td class="bg-yellow">Nízké</td><td class="bg-red">Vysoké</td>
+          <td class="bg-orange">Střední</td><td class="bg-red">Vysoké</td><td class="bg-red">Vysoké</td>
+        </tr>
+        <tr>
+          <th>4. Sběr dat</th>
+          <td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td>
+          <td class="bg-green">V pořádku</td><td class="bg-yellow">Nízké</td><td class="bg-orange">Střední</td>
+          <td class="bg-yellow">Nízké</td><td class="bg-orange">Střední</td><td class="bg-red">Vysoké</td>
+        </tr>
+        <tr>
+          <th>5. Analýza</th>
+          <td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td>
+          <td class="bg-green">V pořádku</td><td class="bg-orange">Střední</td><td class="bg-red">Vysoké</td>
+          <td class="bg-orange">Střední</td><td class="bg-red">Vysoké</td><td class="bg-red">Vysoké</td>
+        </tr>
+        <tr>
+          <th>6. Interpretace</th>
+          <td class="bg-gray">—</td><td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td>
+          <td class="bg-green">V pořádku</td><td class="bg-orange">Střední</td><td class="bg-red">Vysoké</td>
+          <td class="bg-orange">Střední</td><td class="bg-red">Vysoké</td><td class="bg-red">Vysoké</td>
+        </tr>
+        <tr>
+          <th>7. Komunikace</th>
+          <td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td><td class="bg-green">V pořádku</td>
+          <td class="bg-green">V pořádku</td><td class="bg-yellow">Nízké</td><td class="bg-orange">Střední</td>
+          <td class="bg-yellow">Nízké</td><td class="bg-orange">Střední</td><td class="bg-red">Vysoké</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="podrobne">
+  <h2>Podrobné rozepsání</h2>
+
+  <details class="phase">
+    <summary><span class="phase-num">Fáze 1</span> Vymezení výzkumného problému</summary>
+    <p>Téma, výzkumná otázka, cíl práce. Fáze, kde se rozhoduje, co vůbec stojí za zkoumání.</p>
+
+    <div class="role-block">
+      <h4>Nástroj</h4>
+      <div class="cell cell-gray"><div class="cell-label">Podnět · nepravděpodobné</div><p>Instrumentální AI jako podnět k vlastnímu myšlení nedává smysl. Pokud AI jen přeloží nebo zformátuje, nemůže sloužit jako inspirace pro vymezení problému.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Úprava · v pořádku</div><p class="example">„Přeformuluj mou výzkumnou otázku do akademické angličtiny."</p><p>Student má vlastní otázku, AI pomáhá s jazykovou formou. Obsah zůstává na studentovi.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Převzetí · v pořádku</div><p class="example">„Navrhni synonyma ke klíčovým pojmům pro vyhledávání."</p><p>AI generuje synonyma k pojmům, které student sám vybral. Výstup je ověřitelný.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Konzultant</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Jaké aspekty AI gramotnosti by šlo zkoumat?" Student si projde návrhy a formuluje vlastní otázku.</p><p>AI rozšiřuje prostor možností, ale student prochází vlastním procesem uvažování.</p></div>
+      <div class="cell cell-yellow"><div class="cell-label">Úprava · nízké riziko</div><p class="example">„Navrhni formulaci výzkumné otázky." Student ji přepracuje a zúží na svůj kontext.</p><p>Záleží na hloubce úpravy. Pokud student zásadně restrukturuje a zdůvodní, je to v pořádku. Pokud jen kosmeticky přeformuluje, přejímá rámování AI.</p></div>
+      <div class="cell cell-orange"><div class="cell-label">Převzetí · střední riziko</div><p class="example">„Navrhni mi výzkumnou otázku pro diplomku o AI gramotnosti." Student ji použije jak je.</p><p>Student přeskočil klíčovou fázi: vlastní identifikaci toho, co ho zajímá. AI navrhuje konvenční otázky. Student nemůže vysvětlit, proč zkoumá právě toto.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Interpret</h4>
+      <div class="cell cell-yellow"><div class="cell-label">Podnět · nízké riziko</div><p class="example">„Analyzuj trendy v publikacích o AI literacy a navrhni výzkumné mezery." Student si přečte a sám identifikuje svůj směr.</p><p>AI provádí analytickou práci, ale student ji používá jen jako vstup. Riziko: nekritické přijetí AI závěrů.</p></div>
+      <div class="cell cell-orange"><div class="cell-label">Úprava · střední riziko</div><p class="example">„Navrhni výzkumný problém včetně zdůvodnění." Student změní formulaci, ale ponechá AI rámování.</p><p>AI definovala, co je problém a proč je relevantní. Úprava formulace nemění fakt, že konceptuální práce byla delegována.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Vymysli výzkumný problém, otázku i cíl pro diplomku o AI ve vzdělávání."</p><p>Celá konceptuální fáze delegována. Student nezažil proces nevědění, který je pro výzkum konstitutivní. Práce je od začátku epistemicky cizí.</p></div>
+    </div></details>
+
+  <details class="phase">
+    <summary><span class="phase-num">Fáze 2</span> Rešerše literatury</summary>
+    <p>Zmapování existujícího poznání. Fáze, kde výzkumník buduje porozumění tomu, co už je známo.</p>
+
+    <div class="role-block">
+      <h4>Nástroj</h4>
+      <div class="cell cell-gray"><div class="cell-label">Podnět · nepravděpodobné</div><p>Formátování citací nebo překlad abstraktu jako podnět k vlastnímu zpracování je nepřirozené.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Úprava · v pořádku</div><p class="example">„Převeď tento seznam referencí do APA 7." Student zkontroluje a opraví chyby.</p><p>Mechanická práce, ověřitelný výstup. Kontrola je nutná (AI dělá v citacích chyby).</p></div>
+      <div class="cell cell-green"><div class="cell-label">Převzetí · v pořádku</div><p class="example">„Přelož tento abstrakt z angličtiny do češtiny."</p><p>Překlad nemění obsah poznání. AI nezasahuje do toho, co student považuje za relevantní.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Konzultant</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Jaké teoretické přístupy existují k výzkumu AI gramotnosti?" Student si dohledá primární zdroje sám.</p><p>AI orientuje v poli, ale student si buduje vlastní porozumění čtením primárních zdrojů.</p></div>
+      <div class="cell cell-yellow"><div class="cell-label">Úprava · nízké riziko</div><p class="example">„Shrň mi hlavní argumenty tohoto článku." Student shrnutí přepracuje po vlastním přečtení.</p><p>Funguje jako scaffolding, pokud student článek skutečně přečte a shrnutí reviduje.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Shrň mi stav poznání v oblasti AI ve vysokoškolské výuce." Student převezme do kapitoly 1.</p><p>Student získává iluzi zmapovaného pole. AI kombinuje konfabulace se selekčním zkreslením. Student neumí posoudit, co chybí.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Interpret</h4>
+      <div class="cell cell-yellow"><div class="cell-label">Podnět · nízké riziko</div><p class="example">„Porovnej přístupy ACRL a SCONUL k informační gramotnosti." Student si přečte a vybuduje vlastní rámec.</p><p>Pokud student ověří a rozšíří, je to produktivní. Riziko: nekritické přijetí AI komparace.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Úprava · vysoké riziko</div><p class="example">„Napiš přehled literatury k mému tématu." Student přeformuluje věty a doplní citace.</p><p>Syntéza literatury je kognitivní práce, ne stylistická. Student neprošel iterativním budováním porozumění.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Napiš mi kompletní literární přehled pro diplomku o AI gramotnosti."</p><p>Nejrizikovější kombinace v rešeršní fázi. AI vymýšlí zdroje, selektuje bez transparentních kritérií. Formálně kompletní, obsahově prázdné.</p></div>
+    </div></details>
+
+  <details class="phase">
+    <summary><span class="phase-num">Fáze 3</span> Design výzkumu</summary>
+    <p>Volba metody, výzkumný plán. Epistemologické rozhodnutí o tom, co uznáváme jako důkaz.</p>
+
+    <div class="role-block">
+      <h4>Nástroj</h4>
+      <div class="cell cell-gray"><div class="cell-label">Podnět · nepravděpodobné</div><p>Instrumentální výstupy v designu výzkumu neslouží jako podnět k vlastnímu myšlení o metodologii.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Úprava · v pořádku</div><p class="example">„Vytvořil jsem dotazník, zformátuj ho pro Google Forms."</p><p>Obsah dotazníku je studentův, AI řeší technickou formu.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Převzetí · v pořádku</div><p class="example">„Vytvoř šablonu pro záznam pozorování s těmito poli."</p><p>Student definoval strukturu, AI ji jen realizuje.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Konzultant</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Jaké metody se používají pro výzkum studentské zkušenosti s AI?" Student si nastuduje a zvolí sám.</p><p>Klíčové: student musí umět zdůvodnit svou volbu, nejen říct „protože AI navrhla."</p></div>
+      <div class="cell cell-yellow"><div class="cell-label">Úprava · nízké riziko</div><p class="example">„Navrhni strukturu polostrukturovaného rozhovoru." Student přepracuje podle vlastního porozumění.</p><p>Pokud student rozumí logice za každou otázkou a upraví podle vlastní znalosti terénu, je to produktivní scaffolding.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Navrhni výzkumný plán pro kvalitativní studii." Student plán použije bez změn.</p><p>Volba metody je epistemologické rozhodnutí. Na obhajobě neobstojí otázka „proč jste zvolil právě tuto metodu?"</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Interpret</h4>
+      <div class="cell cell-orange"><div class="cell-label">Podnět · střední riziko</div><p class="example">„Zhodnoť, jestli je tematická analýza vhodná pro mou výzkumnou otázku a proč."</p><p>AI posuzuje vhodnost metody, což je expertní úkon. Bez ověření v metodologické literatuře riskuje přijetí povrchního hodnocení.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Úprava · vysoké riziko</div><p class="example">„Navrhni kompletní výzkumný design včetně zdůvodnění." Student změní metodu, ale ponechá argumentaci AI.</p><p>AI vytvořila argumentační strukturu. Student nedokáže obhájit, proč design vypadá tak, jak vypadá.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Navrhni celou metodologii mé diplomky: metodu, vzorek, etiku, analýzu."</p><p>Kompletní delegace designu. Student nemá vlastní vztah k metodologickým volbám.</p></div>
+    </div></details>
+
+  <details class="phase">
+    <summary><span class="phase-num">Fáze 4</span> Sběr dat / pramenů</summary>
+    <p>Empirický materiál, prameny, texty. Fáze, kde AI je typicky nejbezpečnější.</p>
+
+    <div class="role-block">
+      <h4>Nástroj</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Jaké databáze by mohly obsahovat relevantní prameny?" Student hledá sám.</p><p>AI orientuje v informačním prostředí. Legitimní navigační pomoc.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Úprava · v pořádku</div><p class="example">„Vyčisti přepis rozhovoru: odstraň výplňová slova, oprav diakritiku." Student zkontroluje věcnou správnost.</p><p>Technická úprava surových dat. Rutinní práce, kde AI šetří čas bez vlivu na poznání.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Převzetí · v pořádku</div><p class="example">„Přepiš tuto audio nahrávku rozhovoru."</p><p>Mechanický přepis. Nejbezpečnější instrumentální použití.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Konzultant</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Jaké typy dokumentů by mohly být relevantní pro analýzu AI politik?"</p><p>Rozhodnutí o tom, co je relevantní, zůstává na výzkumníkovi.</p></div>
+      <div class="cell cell-yellow"><div class="cell-label">Úprava · nízké riziko</div><p class="example">„Zkontroluj, jestli můj výběr respondentů odpovídá kritériím záměrného výběru."</p><p>AI poskytuje zpětnou vazbu na výběr, který udělal student. Riziko: nekritické přijetí doporučení AI.</p></div>
+      <div class="cell cell-orange"><div class="cell-label">Převzetí · střední riziko</div><p class="example">„Vyber z těchto 50 dokumentů 15 nejrelevantnějších pro mou analýzu."</p><p>AI rozhoduje o hranicích korpusu. To je analytické rozhodnutí maskované jako technický úkon.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Interpret</h4>
+      <div class="cell cell-yellow"><div class="cell-label">Podnět · nízké riziko</div><p class="example">„Analyzuj, které z těchto zdrojů pokrývají aspekt X a které aspekt Y." Student si zmapuje terén a rozhodne sám.</p><p>Pokud si student ověří kategorizaci, je riziko nízké.</p></div>
+      <div class="cell cell-orange"><div class="cell-label">Úprava · střední riziko</div><p class="example">„Navrhni kritéria pro zahrnutí/vyloučení pramenů z analýzy." Student kritéria upraví.</p><p>Kritéria inkluze/exkluze definují, co se stane daty. Student neumí obhájit, proč právě tato kritéria.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Projdi tyto dokumenty a vyber, které jsou relevantní pro můj výzkum, a zdůvodni proč."</p><p>AI definuje korpus i zdůvodnění. Rozhodnutí, které fundamentálně ovlivňuje, jaké výsledky student dostane.</p></div>
+    </div></details>
+
+  <details class="phase">
+    <summary><span class="phase-num">Fáze 5</span> Analýza</summary>
+    <p>Zpracování materiálu. Kritická fáze, kde výzkumník iterativně buduje porozumění datům.</p>
+
+    <div class="role-block">
+      <h4>Nástroj</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Jaké kódy by se daly přiřadit k tomuto segmentu textu?" Student posoudí a vytvoří vlastní kódy.</p><p>Funguje jako kontrola vlastního myšlení.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Úprava · v pořádku</div><p class="example">„Seřaď segmenty textu podle těchto kódů, které jsem vytvořil."</p><p>Student definoval kódy, AI třídí mechanicky. Kognitivní práce zůstala studentovi.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Převzetí · v pořádku</div><p class="example">„Spočítej frekvence kódů v mém datovém souboru a vygeneruj graf."</p><p>Čistě výpočetní úkon. AI je kalkulátor.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Konzultant</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Podívej se na mé kódy. Nevidíš vzorce, které bych mohl přehlížet?"</p><p>AI jako druhý pár očí. Produktivní, pokud student neslepe nepřijme vše, co AI navrhne.</p></div>
+      <div class="cell cell-orange"><div class="cell-label">Úprava · střední riziko</div><p class="example">„Navrhni tematickou mapu z těchto kódů." Student mapu přepracuje.</p><p>Pokud student přestrukturuje podle vlastního porozumění, je to OK. Pokud jen přejmenuje témata, přejímá AI analytiku.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Analyzuj tyto rozhovory pomocí tematické analýzy a vygeneruj témata."</p><p>Student přeskočil iterativní budování porozumění datům. Chybí audit trail.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Interpret</h4>
+      <div class="cell cell-orange"><div class="cell-label">Podnět · střední riziko</div><p class="example">„Jaké alternativní interpretace by mohly existovat pro tento vzorec v datech?"</p><p>Produktivní pro decentraci, ale vyžaduje, aby student měl vlastní interpretaci jako výchozí bod.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Úprava · vysoké riziko</div><p class="example">„Analyzuj rozhovory a vytvoř kódy i témata." Student přejmenuje témata a změní pořadí.</p><p>Kosmetická úprava AI analýzy. Student se nenaučil analyzovat, naučil se editovat cizí analýzu.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Proveď kompletní tematickou analýzu mých dat a napiš výsledky."</p><p>Nejrizikovější kombinace ve výzkumném workflow. Práce je formálně hotová, epistemicky neexistuje.</p></div>
+    </div></details>
+
+  <details class="phase">
+    <summary><span class="phase-num">Fáze 6</span> Interpretace výsledků</summary>
+    <p>Závěry, odpověď na výzkumnou otázku. Fáze, kde výzkumník propojuje zjištění s širším poznáním.</p>
+
+    <div class="role-block">
+      <h4>Nástroj</h4>
+      <div class="cell cell-gray"><div class="cell-label">Podnět · nepravděpodobné</div><p>Instrumentální výstupy v interpretační fázi neslouží jako podnět. Interpretace vyžaduje vlastní myšlení.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Úprava · v pořádku</div><p class="example">„Zkontroluj, jestli mé závěry jazykově odpovídají datům: netvrdím něco silnějšího, než data ukazují?"</p><p>AI kontroluje konzistenci jazyka, ne obsah závěrů.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Převzetí · v pořádku</div><p class="example">„Zformátuj mé závěry podle šablony časopisu."</p><p>Čistě formální úkon. Obsah závěrů je studentův.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Konzultant</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Jaké alternativní výklady mých zjištění by mohly existovat?"</p><p>AI decentruje studentovo myšlení. Konfrontace s alternativami posiluje vlastní argumentaci.</p></div>
+      <div class="cell cell-orange"><div class="cell-label">Úprava · střední riziko</div><p class="example">„Navrhni strukturu diskusní kapitoly na základě mých výsledků." Student přepracuje strukturu.</p><p>Pokud student zásadně restrukturuje a přidá vlastní propojení s literaturou, je to přijatelné.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Na základě mých výsledků napiš závěry a doporučení."</p><p>Student nemá vlastní odpověď na vlastní výzkumnou otázku. Formálně práci dokončil, epistemicky ne.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Interpret</h4>
+      <div class="cell cell-orange"><div class="cell-label">Podnět · střední riziko</div><p class="example">„Jak moje zjištění korespondují s teorií X? Jaké jsou implikace?"</p><p>Produktivní, pokud student má vlastní interpretaci jako výchozí bod a AI slouží ke konfrontaci.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Úprava · vysoké riziko</div><p class="example">„Napiš diskusní kapitolu propojující mé výsledky s literaturou." Student přeformuluje věty.</p><p>Jádro výzkumu (propojení zjištění s kontextem) bylo delegováno.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Interpretuj mé výsledky, odpověz na výzkumnou otázku a navrhni implikace pro praxi."</p><p>Kompletní delegace interpretace. Epistemicky prázdné. Akademicky neobhajitelné.</p></div>
+    </div></details>
+
+  <details class="phase">
+    <summary><span class="phase-num">Fáze 7</span> Komunikace</summary>
+    <p>Psaní textu, příprava prezentace. Fáze přenosu poznání. Pozor: při psaní se interpretace a komunikace snadno prolínají.</p>
+
+    <div class="role-block">
+      <h4>Nástroj</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Jak by mohla vypadat struktura článku pro konferenci?" Student si projde a navrhne vlastní osnovu.</p><p>Inspirace formou neovlivňuje obsah poznání.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Úprava · v pořádku</div><p class="example">„Oprav stylistické chyby v mém textu a navrhni plynulejší formulace."</p><p>Jazyková korektura vlastního textu. Analogie s lidským korektorem.</p></div>
+      <div class="cell cell-green"><div class="cell-label">Převzetí · v pořádku</div><p class="example">„Přelož můj abstrakt do angličtiny."</p><p>Překlad vlastního textu. Srovnatelné s profesionálním překladatelem.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Konzultant</h4>
+      <div class="cell cell-green"><div class="cell-label">Podnět · v pořádku</div><p class="example">„Je můj text srozumitelný pro neodborné publikum? Co bys změnil?"</p><p>AI jako testovací čtenář. Vysoce produktivní použití.</p></div>
+      <div class="cell cell-yellow"><div class="cell-label">Úprava · nízké riziko</div><p class="example">„Přepiš tuto kapitolu srozumitelněji." Student výstup reviduje.</p><p>Problém nastává, když AI při přepisování změní argumentační strukturu, a student si toho nevšimne.</p></div>
+      <div class="cell cell-orange"><div class="cell-label">Převzetí · střední riziko</div><p class="example">„Napiš úvod k mé práci na základě těchto bodů." Student text použije bez změn.</p><p>AI při psaní nutně interpretuje (volí důrazy, rámuje problém). Student si myslí, že delegoval jen psaní, ale ve skutečnosti delegoval i část myšlení.</p></div>
+    </div>
+
+    <div class="role-block">
+      <h4>Interpret</h4>
+      <div class="cell cell-yellow"><div class="cell-label">Podnět · nízké riziko</div><p class="example">„Jak bych mohl přesvědčivěji propojit svá zjištění s praktickými implikacemi?"</p><p>Hraničí s interpretací, ale pokud student má vlastní závěry a hledá jen způsob prezentace, je to komunikační pomoc.</p></div>
+      <div class="cell cell-orange"><div class="cell-label">Úprava · střední riziko</div><p class="example">„Napiš diskusní kapitolu na základě mých výsledků a závěrů." Student přeformuluje a doplní.</p><p>Zde se komunikace prolíná s interpretací. Pokud student pouze kosmeticky upraví, přejímá AI interpretaci v hávu komunikace.</p></div>
+      <div class="cell cell-red"><div class="cell-label">Převzetí · vysoké riziko</div><p class="example">„Napiš celou práci na základě těchto poznámek a výsledků analýzy."</p><p>Ghostwriting. AI rozhoduje o struktuře argumentu, důrazech, propojení s literaturou. Student nenapsal svou práci.</p></div>
+    </div></details>
+</section>
+
+<section id="vzorce">
+  <h2>Klíčové vzorce matice</h2>
+  <ul class="patterns">
+    <li><strong>Riziko roste doprava a dolů současně.</strong> Doprava: od nástroje přes konzultanta k interpretovi. Dolů: od dřívějších k pozdějším fázím. Fáze 5 a 6 v kombinaci s interpretem jsou kritické.</li>
+    <li><strong>Diagonála bezpečí.</strong> Nástroj plus jakékoli nakládání je zelené v téměř každé fázi.</li>
+    <li><strong>Diagonála rizika.</strong> Interpret plus převzetí je červené od fáze 2.</li>
+    <li><strong>Bezpečný střed.</strong> Konzultant plus podnět je konzistentně zelené. Cílový režim pro studenty.</li>
+    <li><strong>Záludná zóna úprav.</strong> „Úprava" vypadá zodpovědně, ale kvalita úprav rozhoduje o všem. Přejmenování AI témat není analýza. Přeformulování AI textu není vlastní psaní.</li>
+    <li><strong>Skryté prolínání komunikace a interpretace.</strong> AI při psaní textu nutně také interpretuje. Autor si myslí, že delegoval jen psaní, ale ve skutečnosti delegoval i část myšlení.</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>Rámec pro transparentní použití AI v akademické práci &middot; Pracovní verze, Masarykova univerzita &middot; Květen 2026</p>
+  <p>Vojtěch Velísek &middot; ÚK PřF MU</p>
+</footer>
+
+</body>
+</html>
